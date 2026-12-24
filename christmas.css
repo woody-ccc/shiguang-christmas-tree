@@ -285,4 +285,7 @@ html:fullscreen #photo-dialog :is(.photo-caption,.photo-nav,#close-photo){displa
 #photo-shortcuts,
 .shape-dock,
 .control-panel,
-footer{display:none!important}
+footer,
+.topbar,
+.intro,
+.scene-caption{display:none!important}
