@@ -1,0 +1,42 @@
+{
+  "pageTitle": "拾光圣诞 · 点击版",
+  "edition": "A LITTLE CHRISTMAS MAGIC",
+  "subtitle": "点击下方按钮，切换星光形态。\n轻触照片球，拾起一份圣诞回忆。",
+  "theme": "classic",
+  "defaultShape": "tree",
+  "lighting": {
+    "photoCount": 7,
+    "bellSound": false
+  },
+  "photos": [
+    {
+      "src": "/photos/photo-01.jpg",
+      "title": "圣诞回忆 · 01"
+    },
+    {
+      "src": "/photos/photo-02.jpg",
+      "title": "圣诞回忆 · 02"
+    },
+    {
+      "src": "/photos/photo-03.jpg",
+      "title": "圣诞回忆 · 03"
+    },
+    {
+      "src": "/photos/photo-04.jpg",
+      "title": "圣诞回忆 · 04"
+    },
+    {
+      "src": "/photos/photo-05.jpg",
+      "title": "圣诞回忆 · 05"
+    },
+    {
+      "src": "/photos/photo-06.jpg",
+      "title": "圣诞回忆 · 06"
+    },
+    {
+      "src": "/photos/photo-07.png",
+      "title": "送给 Chris 老师的圣诞祝福"
+    }
+  ],
+  "configVersion": "1798148109783"
+}
